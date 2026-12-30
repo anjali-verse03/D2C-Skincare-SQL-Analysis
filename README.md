@@ -21,7 +21,7 @@ This project uses structured sales data to explore buying patterns, customer gro
 ### 1. Revenue Analysis
 How total revenue is generated, how it changes month by month, and how different payment methods and sales channels contribute to it. It also looks at average order value and the impact of discounts on revenue.
 
-### 2. Return and Order Loss Analysis
+### 2. Return rate Analysis
 How many orders are delivered, returned or cancelled, and which payment methods and sales channels show higher loss. This helps in understanding where revenue is being lost.
 
 ### 3. Customer Analysis
